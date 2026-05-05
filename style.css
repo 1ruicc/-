@@ -1,0 +1,56 @@
+/* 基本版面配置 */
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* 心情方塊 */
+#colorBox {
+    width: 120px;
+    height: 120px;
+    background-color: #eeeeee;
+    margin: 20px auto;
+    border-radius: 50%; /* 圓形看起來更親切 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease; /* 變色平滑度 */
+}
+
+#moodEmoji {
+    font-size: 60px;
+    line-height: 1;
+}
+
+/* 按鈕設計 */
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#happyBtn { background-color: #FFD700; }
+#sadBtn { background-color: #AEC6CF; }
+#resetBtn { background-color: #E0E0E0; }
+
+button:hover {
+    transform: scale(1.1); /* 稍微放大 */
+    filter: brightness(0.9);
+}
